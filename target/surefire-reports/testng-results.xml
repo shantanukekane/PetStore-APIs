@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="17" passed="17" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-12T22:51:45 IST" name="Surefire suite" finished-at="2026-01-12T22:52:51 IST" duration-ms="65212">
+    <groups>
+    </groups>
+    <test started-at="2026-01-12T22:51:45 IST" name="Surefire test" finished-at="2026-01-12T22:52:51 IST" duration-ms="65212">
+      <class name="api.test.UserTest">
+        <test-method is-config="true" signature="Setup()[pri:0, instance:api.test.UserTest@1e730495]" started-at="2026-01-12T22:52:41 IST" name="Setup" finished-at="2026-01-12T22:52:42 IST" duration-ms="930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="testPostUser()[pri:1, instance:api.test.UserTest@1e730495]" started-at="2026-01-12T22:52:42 IST" name="testPostUser" finished-at="2026-01-12T22:52:43 IST" duration-ms="1708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUserbyName()[pri:2, instance:api.test.UserTest@1e730495]" started-at="2026-01-12T22:52:43 IST" name="testGetUserbyName" finished-at="2026-01-12T22:52:45 IST" duration-ms="2079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserbyName -->
+        <test-method signature="testUpdateUserByName()[pri:3, instance:api.test.UserTest@1e730495]" started-at="2026-01-12T22:52:45 IST" name="testUpdateUserByName" finished-at="2026-01-12T22:52:49 IST" duration-ms="3670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserByName -->
+        <test-method signature="testDeleteUserByName()[pri:4, instance:api.test.UserTest@1e730495]" started-at="2026-01-12T22:52:49 IST" name="testDeleteUserByName" finished-at="2026-01-12T22:52:51 IST" duration-ms="1634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserByName -->
+      </class> <!-- api.test.UserTest -->
+      <class name="api.test.DDTest">
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:51:55 IST" name="testPostUser" data-provider="LoginData" finished-at="2026-01-12T22:52:15 IST" duration-ms="19855" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1010]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Canedy]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[a@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:15 IST" name="testPostUser" data-provider="LoginData" finished-at="2026-01-12T22:52:17 IST" duration-ms="2038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1020]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kim]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kom]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[b@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@2]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testPostUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:17 IST" name="testPostUser" data-provider="LoginData" finished-at="2026-01-12T22:52:20 IST" duration-ms="3038" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1030]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Smith]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Steve]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[c@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@3]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUser(java.lang.String)[pri:2, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:21 IST" name="testGetUser" data-provider="userNames" finished-at="2026-01-12T22:52:23 IST" duration-ms="2765" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUser -->
+        <test-method signature="testGetUser(java.lang.String)[pri:2, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:23 IST" name="testGetUser" data-provider="userNames" finished-at="2026-01-12T22:52:25 IST" duration-ms="1750" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUser -->
+        <test-method signature="testGetUser(java.lang.String)[pri:2, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:25 IST" name="testGetUser" data-provider="userNames" finished-at="2026-01-12T22:52:27 IST" duration-ms="1905" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUser -->
+        <test-method signature="testDeleteUser(java.lang.String)[pri:3, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:27 IST" name="testDeleteUser" data-provider="userNames" finished-at="2026-01-12T22:52:30 IST" duration-ms="2138" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+        <test-method signature="testDeleteUser(java.lang.String)[pri:3, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:30 IST" name="testDeleteUser" data-provider="userNames" finished-at="2026-01-12T22:52:31 IST" duration-ms="1626" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+        <test-method signature="testDeleteUser(java.lang.String)[pri:3, instance:api.test.DDTest@b62fe6d]" started-at="2026-01-12T22:52:31 IST" name="testDeleteUser" data-provider="userNames" finished-at="2026-01-12T22:52:33 IST" duration-ms="2048" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+      </class> <!-- api.test.DDTest -->
+      <class name="api.test.StoreTest">
+        <test-method is-config="true" signature="setupData()[pri:0, instance:api.test.StoreTest@23f7d05d]" started-at="2026-01-12T22:52:33 IST" name="setupData" finished-at="2026-01-12T22:52:33 IST" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupData -->
+        <test-method signature="testPoststoreOrder()[pri:1, instance:api.test.StoreTest@23f7d05d]" started-at="2026-01-12T22:52:33 IST" name="testPoststoreOrder" finished-at="2026-01-12T22:52:35 IST" duration-ms="1642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPoststoreOrder -->
+        <test-method signature="testGetStoreOrderById()[pri:2, instance:api.test.StoreTest@23f7d05d]" started-at="2026-01-12T22:52:35 IST" name="testGetStoreOrderById" finished-at="2026-01-12T22:52:37 IST" duration-ms="1577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetStoreOrderById -->
+        <test-method signature="testDeletestoreOrderById()[pri:3, instance:api.test.StoreTest@23f7d05d]" started-at="2026-01-12T22:52:37 IST" name="testDeletestoreOrderById" finished-at="2026-01-12T22:52:38 IST" duration-ms="1762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletestoreOrderById -->
+        <test-method signature="testinventorystatus()[pri:4, instance:api.test.StoreTest@23f7d05d]" started-at="2026-01-12T22:52:38 IST" name="testinventorystatus" finished-at="2026-01-12T22:52:41 IST" duration-ms="2277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testinventorystatus -->
+      </class> <!-- api.test.StoreTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
