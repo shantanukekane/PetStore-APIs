@@ -3,6 +3,7 @@ package api.endpoints;
 /*
  *  main Url : https://petstore.swagger.io/v2
  *  User
+ *  
  * create POST: https://petstore.swagger.io/v2/user
  * get user GET : https://petstore.swagger.io/v2/user/{username}
  * Update User PUT: https://petstore.swagger.io/v2/user/{username}
@@ -15,12 +16,15 @@ package api.endpoints;
  * get url = https://petstore.swagger.io/v2/store/order/{orderId}
  * delete url = https://petstore.swagger.io/v2/store/order/{orderId}
  *  
- *  
+ * 
  *  // pet Module
  *  
- *  
- *  
- *  
+ *  post url = https://petstore.swagger.io/v2/pet
+ *  post url for upload = https://petstore.swagger.io/v2/pet/{id}/uploadImage
+ *  get url = https://petstore.swagger.io/v2/pet/{id}
+ *  Put url = https://petstore.swagger.io/v2/pet/{id}
+ *  delete url = https://petstore.swagger.io/v2/pet/{id}
+ *
  */
 
 
@@ -51,14 +55,18 @@ public class Routes {
     public static String get_inv_url = base_url+"/store/inventory";
 	
 	
-	
-	
 	// Pet Module
-	
-	
-	
-	
-	
+    
+    // base url https://petstore.swagger.io/v2
+	 
+   
+	public static String post_peturl = base_url+"/pet";
+	public static String post_petupload_url = base_url+"/pet/{id}/uploadImage";
+	public static String get_peturl = base_url+"/pet/{id}";
+	public static String put_peturl = base_url+"/pet";
+	public static String get_petstatus_url = base_url+"/pet/findByStatus?status=available";
+	public static String delete_peturl = base_url+"/pet/{id}";
+
 	
 	
 	

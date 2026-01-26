@@ -62,7 +62,17 @@ public class UserTest {
 		
 		response.then().log().all();
 		
+		Assert.assertEquals(response.jsonPath().get("email"),Userpayload.getEmail());
+		Assert.assertEquals(response.jsonPath().get("username"),Userpayload.getUsername());
+		Assert.assertEquals(response.jsonPath().get("password"),Userpayload.getPassword());
+
+
+		
 		Assert.assertEquals(response.getStatusCode(),200);
+		
+		
+		
+		
 		
 		logger.info("********* information  is displayed ********");
 

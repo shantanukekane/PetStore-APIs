@@ -30,3 +30,27 @@
 22:52:49.522 [main] INFO  api.test.UserTest - *******  Displayed updated user info  *******
 22:52:49.529 [main] INFO  api.test.UserTest - ****** before Deleting Users information ******
 22:52:51.159 [main] INFO  api.test.UserTest - ****** After Deleing user information ******
+17:20:48.405 [main] INFO  api.test.UserTest - ********* Create the User **********
+17:21:22.690 [main] INFO  api.test.UserTest - ********* User is created **********
+17:21:22.729 [main] INFO  api.test.UserTest - ********* Getting user information  ********
+17:21:24.557 [main] INFO  api.test.UserTest - ********* information  is displayed ********
+17:21:24.569 [main] INFO  api.test.UserTest - ******* Update users information *********
+17:21:27.881 [main] INFO  api.test.UserTest - *******  Displayed updated user info  *******
+17:21:27.890 [main] INFO  api.test.UserTest - ****** before Deleting Users information ******
+17:21:29.772 [main] INFO  api.test.UserTest - ****** After Deleing user information ******
+18:19:25.411 [main] INFO  api.test.UserTest - ********* Create the User **********
+18:19:45.492 [main] INFO  api.test.UserTest - ********* User is created **********
+18:19:45.515 [main] INFO  api.test.UserTest - ********* Getting user information  ********
+18:19:47.402 [main] INFO  api.test.UserTest - ********* information  is displayed ********
+18:19:47.429 [main] INFO  api.test.UserTest - ******* Update users information *********
+18:19:50.577 [main] INFO  api.test.UserTest - *******  Displayed updated user info  *******
+18:19:50.589 [main] INFO  api.test.UserTest - ****** before Deleting Users information ******
+18:19:54.321 [main] INFO  api.test.UserTest - ****** After Deleing user information ******
+18:23:42.186 [main] INFO  api.test.UserTest - ********* Create the User **********
+18:23:53.720 [main] INFO  api.test.UserTest - ********* User is created **********
+18:23:53.758 [main] INFO  api.test.UserTest - ********* Getting user information  ********
+18:23:58.032 [main] INFO  api.test.UserTest - ********* information  is displayed ********
+18:23:58.048 [main] INFO  api.test.UserTest - ******* Update users information *********
+18:24:02.688 [main] INFO  api.test.UserTest - *******  Displayed updated user info  *******
+18:24:02.701 [main] INFO  api.test.UserTest - ****** before Deleting Users information ******
+18:24:04.232 [main] INFO  api.test.UserTest - ****** After Deleing user information ******
